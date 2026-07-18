@@ -1,0 +1,585 @@
+"id","gender","age","pol_orient","cond_jokes","cond_pol_orient","likeab","tried_funny","support","prob_vote","cond_jokes_num"
+"QKodDgY","Masculino",58,6,"Cinco","Izq",5,"Sí, quería ser gracioso",5,0,5
+"A7rxlxW","Masculino",35,6,"Cinco","Izq",7,"Sí, quería ser gracioso",7,6,5
+"GxeL1Y2","Masculino",31,5,"Serio","Der",6,"No, no quería ser gracioso",7,5,0
+"gDbLA64","Masculino",37,9,"Cinco","Der",3,"No, no quería ser gracioso",6,7,5
+"Y5jrOlJ","Masculino",30,3,"Serio","Der",7,"No, no quería ser gracioso",10,6,0
+"rjDVdgX","Femenino",38,3,"Serio","Izq",6,"No, no quería ser gracioso",6,5,0
+"VLpV1KM","Masculino",33,7,"Serio","Der",7,"No, no quería ser gracioso",7,8,0
+"ODQL8RA","Masculino",32,5,"Serio","Der",7,"No, no quería ser gracioso",2,8,0
+"eq5LKKo","Femenino",23,3,"Serio","Izq",0,"No, no quería ser gracioso",0,0,0
+"pbeGJRb","Masculino",28,6,"Serio","Izq",6,"No, no quería ser gracioso",4,2,0
+"eq5L0Xl","Masculino",29,6,"Serio","Izq",3,"No, no quería ser gracioso",2,2,0
+"PdRlk4e","Masculino",34,5,"Serio","Izq",3,"No, no quería ser gracioso",7,2,0
+"5BXLVqP","Masculino",43,4,"Cinco","Izq",5,"Sí, quería ser gracioso",5,5,5
+"81NGEar","Femenino",27,9,"Serio","Der",8,"No, no quería ser gracioso",10,8,0
+"NpqLOVj","Femenino",28,7,"Serio","Der",8,"No, no quería ser gracioso",9,8,0
+"pbeGZPq","Femenino",33,6,"Serio","Izq",5,"No, no quería ser gracioso",7,6,0
+"aQO0lA9","Masculino",28,7,"Serio","Der",4,"No, no quería ser gracioso",1,2,0
+"q45ONNk","Femenino",23,1,"Cinco","Izq",4,"Sí, quería ser gracioso",5,0,5
+"xXV26o9","Masculino",41,4,"Serio","Der",6,"No, no quería ser gracioso",6,5,0
+"aQO0lqX","Femenino",25,4,"Serio","Izq",6,"No, no quería ser gracioso",6,6,0
+"0QVLGB0","Masculino",26,6,"Serio","Izq",6,"No, no quería ser gracioso",6,6,0
+"Me1LPYk","Masculino",37,2,"Serio","Izq",3,"No, no quería ser gracioso",1,2,0
+"rjDVgWM","Masculino",18,2,"Serio","Der",8,"No, no quería ser gracioso",7,5,0
+"b5ZLgXE","Femenino",24,2,"Tres","Der",9,"Sí, quería ser gracioso",7,8,3
+"A7rx02k","Femenino",36,2,"Tres","Izq",4,"Sí, quería ser gracioso",6,4,3
+"J91LgOd","Femenino",25,5,"Serio","Izq",5,"No, no quería ser gracioso",4,2,0
+"gDbLraD","Femenino",26,4,"Tres","Izq",8,"No, no quería ser gracioso",8,8,3
+"rjDVWz5","Masculino",20,5,"Cinco","Izq",6,"Sí, quería ser gracioso",6,6,5
+"kdb511Z","Femenino",46,5,"Serio","Izq",8,"Sí, quería ser gracioso",8,8,0
+"7RXogo0","Masculino",27,8,"Cinco","Izq",7,"Sí, quería ser gracioso",9,7,5
+"RGWR1ol","Femenino",27,4,"Tres","Der",4,"No, no quería ser gracioso",10,6,3
+"xXV2El5","Femenino",29,5,"Serio","Der",8,"No, no quería ser gracioso",8,6,0
+"EkqLe7q","Femenino",26,5,"Serio","Der",6,"No, no quería ser gracioso",8,7,0
+"Xx5EdXe","Femenino",24,3,"Tres","Der",6,"Sí, quería ser gracioso",8,6,3
+"44aLYQY","Masculino",40,5,"Cinco","Izq",8,"No, no quería ser gracioso",9,9,5
+"Me1L2AX","Masculino",25,8,"Tres","Izq",5,"No, no quería ser gracioso",6,5,3
+"lbaLjzo","Masculino",30,10,"Cinco","Izq",1,"No, no quería ser gracioso",4,0,5
+"D4q5oQj","Masculino",32,5,"Cinco","Izq",3,"No, no quería ser gracioso",3,2,5
+"jaeL4DY","Femenino",28,8,"Cinco","Izq",7,"Sí, quería ser gracioso",8,7,5
+"7RXo0R6","Masculino",30,5,"Serio","Izq",1,"No, no quería ser gracioso",1,1,0
+"zxEZBNg","Femenino",23,2,"Cinco","Der",5,"Sí, quería ser gracioso",5,6,5
+"q45OQRg","Prefiero no decirlo",35,3,"Serio","Der",9,"No, no quería ser gracioso",8,7,0
+"VLpV7MJ","Femenino",25,7,"Cinco","Izq",5,"Sí, quería ser gracioso",7,6,5
+"Zj9lkzy","Masculino",29,5,"Serio","Der",5,"No, no quería ser gracioso",4,5,0
+"J91LjVd","Femenino",24,6,"Serio","Der",5,"No, no quería ser gracioso",5,4,0
+"ob9oNZO","Masculino",27,3,"Serio","Der",4,"No, no quería ser gracioso",2,2,0
+"D4q5ORN","Masculino",20,2,"Serio","Izq",8,"No, no quería ser gracioso",8,7,0
+"EkqLV9X","Masculino",41,9,"Serio","Izq",7,"No, no quería ser gracioso",8,5,0
+"yPXx8NW","Masculino",25,3,"Serio","Izq",6,"No, no quería ser gracioso",8,8,0
+"A7rxM2N","Femenino",29,5,"Cinco","Izq",0,"Sí, quería ser gracioso",0,0,5
+"vGX48q0","Masculino",30,5,"Serio","Der",2,"No, no quería ser gracioso",6,6,0
+"44aLlGb","Masculino",23,5,"Serio","Izq",10,"No, no quería ser gracioso",10,10,0
+"PdRlJd5","Femenino",25,4,"Serio","Der",3,"No, no quería ser gracioso",5,4,0
+"1AWMo4M","Masculino",24,5,"Tres","Der",3,"Sí, quería ser gracioso",2,2,3
+"ob9oLVb","Femenino",25,5,"Serio","Der",5,"Sí, quería ser gracioso",2,0,0
+"KYpLjeV","Masculino",35,5,"Serio","Der",4,"No, no quería ser gracioso",4,5,0
+"lbaLEyW","Masculino",33,8,"Cinco","Der",1,"Sí, quería ser gracioso",3,0,5
+"9qNOKb4","Femenino",40,4,"Cinco","Der",6,"Sí, quería ser gracioso",8,8,5
+"7RXokB6","Masculino",25,6,"Serio","Der",6,"No, no quería ser gracioso",6,7,0
+"2EjLWPD","Masculino",22,6,"Serio","Der",8,"No, no quería ser gracioso",10,6,0
+"44aL6rY","Masculino",48,1,"Serio","Der",6,"Sí, quería ser gracioso",3,4,0
+"lbaLxD5","Femenino",24,8,"Serio","Der",9,"No, no quería ser gracioso",10,8,0
+"BzEZrp4","Otro",33,4,"Cinco","Izq",2,"Sí, quería ser gracioso",7,6,5
+"2EjLp4e","Femenino",27,4,"Cinco","Der",6,"No, no quería ser gracioso",7,6,5
+"A7rxENo","Masculino",25,5,"Tres","Izq",6,"No, no quería ser gracioso",8,7,3
+"BzEZvZ1","Masculino",32,7,"Serio","Izq",7,"No, no quería ser gracioso",8,7,0
+"b5ZLaYZ","Masculino",30,6,"Tres","Izq",6,"Sí, quería ser gracioso",7,7,3
+"44aLZRb","Masculino",21,6,"Serio","Der",5,"No, no quería ser gracioso",7,3,0
+"81NG97l","Femenino",23,5,"Serio","Der",9,"No, no quería ser gracioso",8,8,0
+"LZDXl6y","Femenino",28,3,"Cinco","Izq",6,"Sí, quería ser gracioso",8,7,5
+"BzEZN0e","Femenino",27,3,"Tres","Der",5,"No, no quería ser gracioso",5,5,3
+"7RXoGzZ","Femenino",33,1,"Tres","Izq",6,"Sí, quería ser gracioso",7,7,3
+"b5ZLbZ7","Femenino",33,3,"Tres","Der",0,"Sí, quería ser gracioso",0,0,3
+"gDbLKaP","Masculino",28,5,"Serio","Izq",7,"No, no quería ser gracioso",7,8,0
+"81NG7Ro","Masculino",22,6,"Serio","Der",7,"No, no quería ser gracioso",8,6,0
+"ob9oXgN","Masculino",30,1,"Cinco","Izq",5,"Sí, quería ser gracioso",8,8,5
+"7RXo8L6","Masculino",44,6,"Serio","Der",6,"Sí, quería ser gracioso",6,6,0
+"0QVLpOA","Masculino",19,10,"Tres","Der",9,"No, no quería ser gracioso",10,9,3
+"LZDXQg2","Otro",23,3,"Tres","Der",2,"Sí, quería ser gracioso",3,1,3
+"QKod6g8","Femenino",21,8,"Tres","Izq",6,"Sí, quería ser gracioso",10,8,3
+"q45Ox57","Femenino",22,5,"Serio","Der",5,"No, no quería ser gracioso",6,7,0
+"rjDVNpv","Femenino",26,5,"Serio","Izq",6,"No, no quería ser gracioso",7,7,0
+"Me1Lkol","Masculino",38,1,"Serio","Der",7,"No, no quería ser gracioso",9,6,0
+"ob9d6V5","Femenino",28,4,"Serio","Izq",4,"No, no quería ser gracioso",2,0,0
+"xXVyxvv","Masculino",63,7,"Serio","Der",9,"No, no quería ser gracioso",10,8,0
+"b5ZrVgZ","Masculino",24,7,"Tres","Izq",3,"No, no quería ser gracioso",5,2,3
+"LZDY1gp","Masculino",51,2,"Cinco","Der",7,"No, no quería ser gracioso",8,7,5
+"81N8o55","Masculino",28,5,"Cinco","Der",0,"No, no quería ser gracioso",0,0,5
+"jaeWDR6","Femenino",26,5,"Serio","Der",8,"No, no quería ser gracioso",9,9,0
+"Zj9YjW5","Masculino",38,8,"Cinco","Izq",5,"No, no quería ser gracioso",5,5,5
+"Y5jY5KW","Masculino",38,5,"Serio","Der",5,"Sí, quería ser gracioso",9,9,0
+"zxEJxVq","Masculino",27,8,"Serio","Izq",5,"Sí, quería ser gracioso",4,5,0
+"xXVyXOG","Masculino",28,5,"Serio","Der",7,"No, no quería ser gracioso",10,8,0
+"jaeWe6Y","Femenino",35,5,"Tres","Izq",6,"No, no quería ser gracioso",6,7,3
+"EkqDqd2","Masculino",35,3,"Tres","Izq",3,"Sí, quería ser gracioso",7,4,3
+"GxeDeBp","Masculino",25,8,"Serio","Der",9,"Sí, quería ser gracioso",10,10,0
+"2EjvXyp","Masculino",28,5,"Tres","Der",5,"Sí, quería ser gracioso",4,2,3
+"0QVvdpB","Femenino",20,3,"Serio","Izq",5,"No, no quería ser gracioso",6,7,0
+"ODQYlGK","Femenino",23,3,"Serio","Izq",5,"No, no quería ser gracioso",5,6,0
+"BzEDKk7","Femenino",38,2,"Serio","Der",9,"No, no quería ser gracioso",9,6,0
+"Zj9Yolv","Femenino",26,2,"Cinco","Izq",8,"Sí, quería ser gracioso",3,7,5
+"gDbZe7M","Femenino",31,1,"Cinco","Der",2,"No, no quería ser gracioso",2,2,5
+"aQOEej2","Femenino",22,5,"Serio","Izq",8,"No, no quería ser gracioso",6,8,0
+"ob9deXX","Femenino",26,4,"Serio","Der",5,"No, no quería ser gracioso",6,6,0
+"yPXv4xg","Femenino",28,8,"Tres","Der",6,"Sí, quería ser gracioso",7,7,3
+"lbaWOY5","Masculino",21,5,"Cinco","Der",5,"Sí, quería ser gracioso",0,0,5
+"81N8ZqA","Masculino",39,7,"Serio","Izq",8,"No, no quería ser gracioso",7,8,0
+"81N8ZZo","Masculino",31,4,"Serio","Der",5,"No, no quería ser gracioso",5,2,0
+"2EjvKRV","Masculino",28,6,"Serio","Der",7,"No, no quería ser gracioso",10,10,0
+"QKoYVDA","Masculino",21,7,"Cinco","Der",8,"Sí, quería ser gracioso",7,7,5
+"pbeWO7y","Femenino",45,5,"Tres","Izq",10,"Sí, quería ser gracioso",9,10,3
+"EkqDWNB","Otro",28,2,"Cinco","Der",5,"Sí, quería ser gracioso",5,6,5
+"zxEJYva","Masculino",37,3,"Serio","Izq",10,"No, no quería ser gracioso",9,9,0
+"PdRYOW5","Femenino",20,6,"Tres","Izq",7,"Sí, quería ser gracioso",7,6,3
+"5BXv1Yo","Masculino",29,3,"Serio","Izq",7,"No, no quería ser gracioso",7,8,0
+"Me1YbyE","Masculino",21,4,"Serio","Izq",7,"No, no quería ser gracioso",8,7,0
+"xXVyd8E","Femenino",24,6,"Serio","Der",7,"No, no quería ser gracioso",7,5,0
+"dWbjAZr","Femenino",28,4,"Serio","Der",2,"No, no quería ser gracioso",3,3,0
+"RGWYLVQ","Femenino",25,5,"Serio","Izq",5,"No, no quería ser gracioso",6,5,0
+"eq52L40","Masculino",49,9,"Serio","Der",0,"No, no quería ser gracioso",3,4,0
+"5BXvG4d","Masculino",31,5,"Serio","Der",5,"Sí, quería ser gracioso",7,6,0
+"D4qDJaR","Masculino",27,5,"Tres","Izq",0,"Sí, quería ser gracioso",4,0,3
+"eq5271x","Femenino",26,1,"Serio","Izq",10,"No, no quería ser gracioso",10,10,0
+"rjDLrGX","Masculino",47,5,"Serio","Izq",5,"No, no quería ser gracioso",5,5,0
+"Xx5YBP4","Femenino",24,5,"Tres","Der",6,"No, no quería ser gracioso",4,5,3
+"Me1YdBg","Femenino",24,5,"Serio","Izq",6,"No, no quería ser gracioso",8,8,0
+"rjDL01o","Femenino",33,5,"Serio","Der",5,"No, no quería ser gracioso",3,4,0
+"KYpD8pk","Femenino",40,4,"Tres","Der",6,"Sí, quería ser gracioso",8,9,3
+"jaeWGr1","Femenino",26,6,"Serio","Izq",3,"No, no quería ser gracioso",5,5,0
+"zxEJW8g","Femenino",23,5,"Serio","Izq",7,"Sí, quería ser gracioso",7,7,0
+"Me1YvXX","Masculino",33,8,"Serio","Der",5,"No, no quería ser gracioso",10,7,0
+"PdRYvbe","Otro",27,1,"Serio","Der",3,"No, no quería ser gracioso",6,7,0
+"PdRYvJ0","Femenino",28,8,"Tres","Der",5,"Sí, quería ser gracioso",8,8,3
+"PdRYbKd","Masculino",23,7,"Cinco","Der",2,"Sí, quería ser gracioso",0,0,5
+"xXVyvbk","Masculino",19,1,"Serio","Der",5,"No, no quería ser gracioso",5,5,0
+"RGWYjV9","Masculino",35,6,"Cinco","Der",6,"No, no quería ser gracioso",6,6,5
+"81N8Ez5","Femenino",34,6,"Serio","Izq",5,"No, no quería ser gracioso",5,6,0
+"1AWvBR1","Masculino",54,10,"Serio","Izq",2,"No, no quería ser gracioso",0,0,0
+"ODQYr1M","Masculino",24,8,"Serio","Der",8,"No, no quería ser gracioso",9,8,0
+"RGWY2xK","Femenino",55,5,"Tres","Der",7,"No, no quería ser gracioso",10,10,3
+"68Dv47k","Masculino",23,8,"Serio","Izq",5,"No, no quería ser gracioso",6,5,0
+"2EjvVOA","Femenino",22,3,"Serio","Der",5,"No, no quería ser gracioso",4,3,0
+"jaeWpQQ","Masculino",29,8,"Serio","Der",5,"No, no quería ser gracioso",6,3,0
+"NpqYg6O","Masculino",42,6,"Serio","Der",6,"No, no quería ser gracioso",7,7,0
+"Y5jYgJd","Femenino",38,6,"Serio","Izq",4,"Sí, quería ser gracioso",6,2,0
+"VLpYypa","Femenino",27,3,"Cinco","Der",9,"No, no quería ser gracioso",10,10,5
+"ob9d1jX","Masculino",43,1,"Serio","Der",5,"No, no quería ser gracioso",7,5,0
+"J91DrLr","Masculino",22,3,"Cinco","Izq",8,"Sí, quería ser gracioso",10,10,5
+"GxeDVok","Femenino",46,9,"Tres","Der",8,"Sí, quería ser gracioso",8,8,3
+"PdRYNKB","Femenino",23,4,"Serio","Izq",6,"No, no quería ser gracioso",7,6,0
+"GxeDOYz","Femenino",29,4,"Tres","Der",6,"No, no quería ser gracioso",8,7,3
+"jaeWRex","Masculino",22,5,"Tres","Izq",5,"No, no quería ser gracioso",4,5,3
+"Xx5YjGg","Masculino",32,5,"Cinco","Der",6,"Sí, quería ser gracioso",6,6,5
+"EkqD90l","Masculino",27,3,"Serio","Der",5,"No, no quería ser gracioso",9,5,0
+"ODQYO8Y","Masculino",23,2,"Serio","Izq",5,"No, no quería ser gracioso",8,6,0
+"NpqYKAl","Masculino",29,6,"Serio","Der",5,"No, no quería ser gracioso",0,0,0
+"ob97brO","Femenino",25,2,"Serio","Der",3,"No, no quería ser gracioso",2,2,0
+"lba7aE5","Masculino",26,5,"Serio","Izq",2,"No, no quería ser gracioso",2,2,0
+"Me1JXrY","Masculino",34,6,"Tres","Izq",7,"Sí, quería ser gracioso",6,6,3
+"68DOLlP","Masculino",25,4,"Serio","Izq",6,"No, no quería ser gracioso",7,6,0
+"2EjJBjA","Masculino",25,1,"Serio","Der",3,"No, no quería ser gracioso",8,6,0
+"eq57Dgx","Masculino",39,6,"Cinco","Der",5,"No, no quería ser gracioso",8,7,5
+"dWbDaYD","Masculino",35,6,"Serio","Izq",0,"No, no quería ser gracioso",5,5,0
+"Y5jMGd6","Masculino",33,3,"Serio","Der",6,"No, no quería ser gracioso",8,7,0
+"PdRX9vx","Femenino",27,5,"Tres","Izq",8,"Sí, quería ser gracioso",6,8,3
+"Me1JRLA","Masculino",21,8,"Serio","Der",6,"No, no quería ser gracioso",7,6,0
+"44aor9O","Femenino",21,5,"Serio","Der",7,"No, no quería ser gracioso",7,6,0
+"GxeJlaO","Prefiero no decirlo",23,3,"Serio","Izq",6,"Sí, quería ser gracioso",7,7,0
+"kdb76Pd","Femenino",31,4,"Serio","Izq",5,"No, no quería ser gracioso",7,8,0
+"lba7Nrk","Femenino",26,7,"Cinco","Izq",5,"No, no quería ser gracioso",7,6,5
+"KYpJoyz","Masculino",34,5,"Serio","Izq",6,"Sí, quería ser gracioso",6,3,0
+"J91JRjr","Masculino",30,7,"Serio","Izq",8,"No, no quería ser gracioso",8,7,0
+"eq57AWl","Masculino",22,9,"Serio","Der",6,"No, no quería ser gracioso",6,6,0
+"kdb7WJd","Masculino",27,7,"Serio","Der",6,"No, no quería ser gracioso",4,5,0
+"rjDddWX","Masculino",50,10,"Serio","Der",10,"No, no quería ser gracioso",10,10,0
+"44aoNXO","Masculino",28,8,"Serio","Der",5,"No, no quería ser gracioso",5,5,0
+"EkqJbEq","Masculino",38,5,"Serio","Izq",7,"No, no quería ser gracioso",6,6,0
+"PdRX8Bd","Femenino",24,6,"Serio","Der",3,"No, no quería ser gracioso",5,3,0
+"KYpJ8vz","Femenino",35,3,"Serio","Izq",6,"No, no quería ser gracioso",7,7,0
+"xXVP47v","Masculino",34,8,"Serio","Der",9,"No, no quería ser gracioso",10,9,0
+"q45KoyY","Masculino",25,7,"Cinco","Der",6,"Sí, quería ser gracioso",10,7,5
+"D4qJMpR","Femenino",24,2,"Serio","Der",8,"No, no quería ser gracioso",8,8,0
+"Me1JM5Y","Femenino",22,4,"Serio","Izq",5,"No, no quería ser gracioso",6,8,0
+"Y5jMkdq","Masculino",21,10,"Serio","Der",5,"No, no quería ser gracioso",5,5,0
+"xXVPoNE","Masculino",35,3,"Serio","Der",3,"Sí, quería ser gracioso",3,3,0
+"5BXGQMN","Femenino",27,8,"Serio","Izq",4,"No, no quería ser gracioso",4,0,0
+"Zj9zy95","Femenino",27,4,"Serio","Der",7,"No, no quería ser gracioso",5,6,0
+"zxErvdZ","Femenino",25,10,"Serio","Izq",7,"No, no quería ser gracioso",6,8,0
+"1AWJ0pM","Femenino",29,5,"Serio","Der",7,"No, no quería ser gracioso",10,6,0
+"PdRXqpB","Masculino",31,8,"Serio","Izq",2,"No, no quería ser gracioso",4,0,0
+"b5Z8pq0","Femenino",25,4,"Cinco","Izq",9,"Sí, quería ser gracioso",10,7,5
+"RGWJAGl","Masculino",23,5,"Serio","Izq",7,"No, no quería ser gracioso",10,7,0
+"vGXORDQ","Masculino",23,5,"Tres","Der",6,"Sí, quería ser gracioso",10,8,3
+"eq57bpe","Femenino",29,5,"Tres","Izq",5,"Sí, quería ser gracioso",6,6,3
+"zxErlxk","Masculino",28,6,"Serio","Izq",8,"No, no quería ser gracioso",7,6,0
+"zxErlvM","Masculino",39,7,"Cinco","Der",9,"Sí, quería ser gracioso",10,9,5
+"1AWJ81O","Femenino",26,6,"Serio","Izq",6,"No, no quería ser gracioso",8,7,0
+"ob97425","Femenino",27,5,"Tres","Der",7,"Sí, quería ser gracioso",8,8,3
+"J91JN6X","Masculino",26,5,"Tres","Der",5,"Sí, quería ser gracioso",6,5,3
+"rjDdxgM","Masculino",26,3,"Cinco","Izq",6,"No, no quería ser gracioso",7,5,5
+"QKoJ6LX","Masculino",66,4,"Serio","Der",6,"No, no quería ser gracioso",5,5,0
+"PdRXMrV","Masculino",23,4,"Serio","Der",7,"No, no quería ser gracioso",8,7,0
+"gDbNjbD","Masculino",21,7,"Serio","Izq",10,"Sí, quería ser gracioso",10,10,0
+"Y5jz5M5","Femenino",27,7,"Serio","Izq",5,"No, no quería ser gracioso",6,5,0
+"eq5x5oq","Masculino",46,7,"Serio","Der",4,"No, no quería ser gracioso",7,5,0
+"KYpBz1k","Masculino",22,7,"Tres","Der",7,"No, no quería ser gracioso",7,6,3
+"VLp1GOl","Masculino",21,7,"Serio","Izq",7,"No, no quería ser gracioso",5,6,0
+"0QVjd4P","Masculino",36,5,"Serio","Izq",6,"No, no quería ser gracioso",4,5,0
+"A7rbKQe","Femenino",24,4,"Serio","Izq",NA,NA,NA,NA,0
+"zxEQMO8","Masculino",22,8,"Serio","Der",7,"No, no quería ser gracioso",7,7,0
+"gDbNMXD","Masculino",43,4,"Cinco","Izq",4,"Sí, quería ser gracioso",5,4,5
+"rjDr6zN","Femenino",30,2,"Serio","Der",6,"No, no quería ser gracioso",5,5,0
+"KYpBoPz","Masculino",24,8,"Tres","Der",8,"Sí, quería ser gracioso",9,9,3
+"A7rbxpl","Masculino",53,9,"Serio","Der",9,"Sí, quería ser gracioso",8,9,0
+"rjDrrAN","Masculino",27,6,"Serio","Der",6,"No, no quería ser gracioso",6,6,0
+"q45Ejp2","Femenino",22,7,"Serio","Izq",NA,NA,NA,NA,0
+"2Ejxlqb","Masculino",26,6,"Cinco","Der",5,"Sí, quería ser gracioso",5,4,5
+"vGXxWK4","Femenino",27,3,"Serio","Der",6,"No, no quería ser gracioso",6,6,0
+"7RX9P0P","Femenino",33,6,"Serio","Der",5,"No, no quería ser gracioso",5,6,0
+"KYpBZqK","Femenino",23,7,"Tres","Der",6,"No, no quería ser gracioso",9,6,3
+"68DQz1e","Femenino",23,8,"Tres","Der",8,"No, no quería ser gracioso",8,7,3
+"PdRBL9P","Otro",22,2,"Serio","Der",1,"No, no quería ser gracioso",2,0,0
+"PdRBZzB","Masculino",36,5,"Cinco","Izq",9,"Sí, quería ser gracioso",9,10,5
+"RGW8MAj","Masculino",37,1,"Tres","Der",7,"Sí, quería ser gracioso",9,9,3
+"VLpoP1M","Masculino",41,6,"Cinco","Izq",10,"Sí, quería ser gracioso",10,10,5
+"Zj9P220","Masculino",53,5,"Serio","Der",8,"No, no quería ser gracioso",8,8,0
+"dWbQdgr","Femenino",27,5,"Serio","Der",2,"No, no quería ser gracioso",0,0,0
+"QKo858g","Masculino",24,9,"Serio","Der",5,"No, no quería ser gracioso",4,3,0
+"VLpo0Xl","Masculino",36,3,"Cinco","Der",4,"Sí, quería ser gracioso",7,6,5
+"0QVoMbQ","Femenino",26,7,"Serio","Der",6,"No, no quería ser gracioso",5,6,0
+"vGXqBgl","Femenino",28,9,"Serio","Izq",6,"No, no quería ser gracioso",7,7,0
+"0QVoM96","Femenino",24,7,"Serio","Der",6,"No, no quería ser gracioso",6,6,0
+"xXV9ZOy","Masculino",29,7,"Serio","Izq",6,"No, no quería ser gracioso",6,5,0
+"2EjOvdA","Masculino",42,6,"Serio","Der",8,"No, no quería ser gracioso",8,7,0
+"GxeYDE2","Masculino",20,7,"Serio","Izq",5,"Sí, quería ser gracioso",6,3,0
+"9qN2E7p","Masculino",22,5,"Serio","Izq",6,"Sí, quería ser gracioso",5,6,0
+"WOJle9J","Femenino",25,5,"Serio","Der",5,"No, no quería ser gracioso",5,6,0
+"1AWGbPM","Masculino",26,4,"Serio","Der",7,"No, no quería ser gracioso",7,8,0
+"xXV94r5","Femenino",23,5,"Serio","Der",8,"No, no quería ser gracioso",10,8,0
+"7RX4196","Masculino",42,2,"Tres","Izq",7,"Sí, quería ser gracioso",10,9,3
+"QKo8zWY","Masculino",33,5,"Serio","Der",NA,NA,NA,NA,0
+"RGW8V0K","Femenino",30,5,"Serio","Der",NA,NA,NA,NA,0
+"gDbWk4D","Masculino",26,8,"Cinco","Der",2,"No, no quería ser gracioso",0,0,5
+"dWbQvKK","Masculino",39,8,"Serio","Der",9,"No, no quería ser gracioso",9,8,0
+"5BXEMeE","Femenino",31,4,"Tres","Der",6,"Sí, quería ser gracioso",6,5,3
+"GxeYbbL","Femenino",27,3,"Serio","Der",4,"No, no quería ser gracioso",4,4,0
+"kdbOr9o","Masculino",25,4,"Serio","Der",3,"No, no quería ser gracioso",3,5,0
+"A7rWQ0y","Masculino",47,5,"Tres","Der",5,"Sí, quería ser gracioso",9,9,3
+"rjD2g1p","Masculino",33,6,"Serio","Der",2,"No, no quería ser gracioso",7,6,0
+"rjD2gzN","Masculino",25,6,"Serio","Izq",6,"No, no quería ser gracioso",7,6,0
+"gDbWp2P","Femenino",26,5,"Serio","Izq",7,"No, no quería ser gracioso",7,8,0
+"VLpoAXy","Masculino",26,4,"Serio","Izq",8,"No, no quería ser gracioso",8,7,0
+"vGXqaX0","Femenino",24,6,"Cinco","Izq",6,"No, no quería ser gracioso",6,5,5
+"GxeYVz2","Masculino",33,7,"Tres","Izq",4,"No, no quería ser gracioso",7,6,3
+"68Dr0MN","Femenino",24,3,"Tres","Der",7,"No, no quería ser gracioso",8,8,3
+"BzE8o6e","Femenino",35,3,"Cinco","Izq",5,"Sí, quería ser gracioso",4,5,5
+"44aP0Wo","Femenino",30,7,"Tres","Der",7,"No, no quería ser gracioso",10,8,3
+"rjD284N","Femenino",34,6,"Serio","Der",5,"No, no quería ser gracioso",5,1,0
+"PdR8ZK5","Masculino",25,3,"Serio","Izq",5,"No, no quería ser gracioso",5,5,0
+"QKo8lkp","Femenino",30,5,"Serio","Der",5,"No, no quería ser gracioso",5,5,0
+"RGW8N0J","Femenino",30,6,"Serio","Der",6,"No, no quería ser gracioso",10,7,0
+"Npq8a90","Masculino",53,7,"Cinco","Izq",7,"Sí, quería ser gracioso",8,5,5
+"BzE8NE5","Femenino",25,5,"Tres","Der",3,"No, no quería ser gracioso",5,3,3
+"QKo8PDp","Masculino",40,4,"Cinco","Izq",1,"Sí, quería ser gracioso",6,1,5
+"RGW8XA4","Otro",35,2,"Serio","Der",1,"No, no quería ser gracioso",5,0,0
+"gDbYjdN","Masculino",32,5,"Cinco","Izq",5,"No, no quería ser gracioso",5,5,5
+"QKovK5p","Femenino",41,1,"Cinco","Izq",8,"Sí, quería ser gracioso",9,8,5
+"A7rA74l","Masculino",30,8,"Serio","Der",7,"No, no quería ser gracioso",7,6,0
+"7RX1bva","Femenino",28,5,"Serio","Izq",5,"No, no quería ser gracioso",6,4,0
+"Zj9vorA","Masculino",40,8,"Serio","Der",7,"No, no quería ser gracioso",8,7,0
+"RGWvMzl","Masculino",36,3,"Serio","Der",7,"No, no quería ser gracioso",10,8,0
+"gDbYqrP","Femenino",32,8,"Serio","Izq",5,"No, no quería ser gracioso",3,4,0
+"rjDGoWp","Femenino",33,5,"Cinco","Der",6,"No, no quería ser gracioso",7,6,5
+"jae5PQY","Masculino",46,5,"Tres","Der",6,"Sí, quería ser gracioso",7,7,3
+"dWbK67A","Femenino",26,4,"Serio","Izq",6,"No, no quería ser gracioso",5,6,0
+"BzEA5o1","Femenino",34,1,"Cinco","Izq",4,"Sí, quería ser gracioso",6,6,5
+"YAXyvN","Masculino",30,8,"Cinco","Der",10,"No, no quería ser gracioso",10,10,5
+"AXNNp0","Masculino",26,7,"Serio","Der",6,"No, no quería ser gracioso",7,6,0
+"PqLL2x","Prefiero no decirlo",30,6,"Tres","Izq",5,"Sí, quería ser gracioso",6,4,3
+"eX889Q","Femenino",27,5,"Tres","Der",8,"No, no quería ser gracioso",7,7,3
+"9KPP81","Femenino",59,8,"Serio","Der",6,"No, no quería ser gracioso",10,5,0
+"J4brX7","Masculino",23,4,"Tres","Izq",4,"Sí, quería ser gracioso",10,5,3
+"4bRYyA","Femenino",39,5,"Serio","Der",7,"No, no quería ser gracioso",10,7,0
+"AXNYeD","Masculino",31,5,"Serio","Der",5,"No, no quería ser gracioso",5,0,0
+"QQpqZ8","Femenino",21,7,"Serio","Izq",5,"No, no quería ser gracioso",5,5,0
+"L2BjRG","Femenino",34,9,"Cinco","Der",1,"Sí, quería ser gracioso",2,0,5
+"1az0PO","Masculino",23,4,"Tres","Der",6,"Sí, quería ser gracioso",7,4,3
+"YAX770","Masculino",41,1,"Serio","Izq",7,"No, no quería ser gracioso",10,8,0
+"yar5NB","Femenino",26,3,"Serio","Der",5,"No, no quería ser gracioso",7,5,0
+"PqLJv1","Femenino",32,2,"Tres","Izq",5,"Sí, quería ser gracioso",6,3,3
+"ojYLW5","Masculino",30,8,"Tres","Izq",3,"Sí, quería ser gracioso",10,0,3
+"goXlYd","Otro",34,3,"Tres","Izq",6,"Sí, quería ser gracioso",7,6,3
+"goXll4","Masculino",38,10,"Serio","Der",8,"No, no quería ser gracioso",10,9,0
+"4bR6eX","Masculino",24,3,"Tres","Izq",6,"Sí, quería ser gracioso",8,4,3
+"QQpbBG","Masculino",47,10,"Tres","Izq",1,"Sí, quería ser gracioso",10,5,3
+"ZBXMKa","Femenino",31,3,"Serio","Der",4,"No, no quería ser gracioso",5,0,0
+"ZBXxjo","Masculino",32,7,"Cinco","Izq",3,"Sí, quería ser gracioso",4,1,5
+"rZRXl5","Femenino",34,5,"Tres","Der",3,"Sí, quería ser gracioso",6,3,3
+"PqLoW5","Masculino",35,6,"Tres","Izq",0,"Sí, quería ser gracioso",0,0,3
+"NZvzzN","Femenino",23,5,"Serio","Izq",6,"Sí, quería ser gracioso",5,7,0
+"aMXVz2","Masculino",27,5,"Tres","Der",5,"Sí, quería ser gracioso",5,5,3
+"qlX6NO","Femenino",23,7,"Cinco","Der",5,"Sí, quería ser gracioso",5,2,5
+"MxlBgk","Masculino",25,3,"Tres","Izq",6,"Sí, quería ser gracioso",6,4,3
+"MxlByk","Femenino",26,3,"Tres","Izq",7,"Sí, quería ser gracioso",8,6,3
+"4bRerA","Femenino",25,5,"Tres","Der",3,"Sí, quería ser gracioso",8,7,3
+"dyXBZA","Masculino",35,8,"Tres","Izq",2,"No, no quería ser gracioso",3,3,3
+"L2BQ11","Femenino",22,4,"Tres","Izq",5,"No, no quería ser gracioso",5,6,3
+"26Y8a9","Masculino",25,6,"Tres","Der",7,"No, no quería ser gracioso",7,6,3
+"YAbDxv","Masculino",32,4,"Tres","Der",5,"Sí, quería ser gracioso",8,3,3
+"26Y8MA","Masculino",24,2,"Tres","Der",5,"No, no quería ser gracioso",7,6,3
+"4bY4y5","Masculino",37,3,"Cinco","Izq",5,"Sí, quería ser gracioso",5,5,5
+"EOGkoB","Femenino",23,3,"Serio","Der",4,"No, no quería ser gracioso",3,0,0
+"rZQDOp","Masculino",30,5,"Tres","Izq",6,"Sí, quería ser gracioso",3,1,3
+"5AYXGE","Masculino",30,4,"Cinco","Der",5,"Sí, quería ser gracioso",3,2,5
+"DGoBpb","Masculino",28,5,"Tres","Izq",3,"No, no quería ser gracioso",6,3,3
+"5AYbLv","Femenino",24,5,"Cinco","Izq",5,"Sí, quería ser gracioso",5,6,5
+"26YXLM","Femenino",27,4,"Serio","Izq",6,"No, no quería ser gracioso",3,5,0
+"R9QxOv","Masculino",32,4,"Cinco","Der",4,"Sí, quería ser gracioso",7,6,5
+"ONZlag","Masculino",30,4,"Serio","Der",5,"No, no quería ser gracioso",8,5,0
+"PqNDqQ","Prefiero no decirlo",40,3,"Tres","Der",5,"Sí, quería ser gracioso",8,0,3
+"BRYxWY","Prefiero no decirlo",36,6,"Cinco","Izq",5,"Sí, quería ser gracioso",8,5,5
+"R9QP5J","Masculino",45,8,"Tres","Izq",7,"No, no quería ser gracioso",10,7,3
+"ojZyQM","Masculino",21,3,"Serio","Izq",6,"No, no quería ser gracioso",7,5,0
+"dyoYyD","Femenino",47,4,"Tres","Der",7,"Sí, quería ser gracioso",10,7,3
+"5AYkj6","Masculino",54,6,"Tres","Der",9,"Sí, quería ser gracioso",10,9,3
+"1aYEMW","Femenino",30,2,"Serio","Der",6,"No, no quería ser gracioso",7,5,0
+"rZQER2","Femenino",23,7,"Serio","Der",9,"No, no quería ser gracioso",10,9,0
+"6BYRQP","Masculino",30,3,"Cinco","Izq",2,"Sí, quería ser gracioso",2,3,5
+"rZQLlp","Femenino",21,1,"Cinco","Izq",7,"Sí, quería ser gracioso",8,8,5
+"v9axDD","Masculino",69,8,"Tres","Der",2,"No, no quería ser gracioso",1,0,3
+"EOGBKA","Femenino",34,6,"Serio","Der",6,"No, no quería ser gracioso",7,5,0
+"L2jEBJ","Femenino",22,1,"Tres","Izq",3,"Sí, quería ser gracioso",8,2,3
+"6BY1EY","Masculino",27,3,"Tres","Der",4,"Sí, quería ser gracioso",0,1,3
+"DGox2l","Masculino",24,8,"Tres","Der",5,"No, no quería ser gracioso",6,2,3
+"jVrEW6","Masculino",25,6,"Tres","Izq",5,"Sí, quería ser gracioso",8,1,3
+"jVrg5R","Femenino",47,4,"Serio","Izq",6,"No, no quería ser gracioso",10,9,0
+"z6AoRR","Masculino",24,2,"Cinco","Izq",5,"No, no quería ser gracioso",10,10,5
+"6BYzAO","Femenino",31,6,"Serio","Der",9,"No, no quería ser gracioso",10,6,0
+"BRYYOR","Femenino",26,3,"Serio","Izq",8,"No, no quería ser gracioso",7,5,0
+"goVl41","Femenino",25,3,"Serio","Der",5,"No, no quería ser gracioso",5,6,0
+"lEjpeV","Masculino",28,3,"Tres","Izq",6,"No, no quería ser gracioso",6,5,3
+"Mx20jl","Masculino",37,10,"Serio","Der",10,"No, no quería ser gracioso",10,10,0
+"V6akyM","Masculino",25,1,"Serio","Der",5,"No, no quería ser gracioso",7,2,0
+"QQqge1","Masculino",24,1,"Tres","Der",3,"Sí, quería ser gracioso",3,0,3
+"4bYW1O","Femenino",30,3,"Tres","Izq",5,"Sí, quería ser gracioso",6,4,3
+"0W0r6P","Masculino",26,4,"Cinco","Izq",7,"Sí, quería ser gracioso",8,5,5
+"z6BxZE","Masculino",34,4,"Tres","Der",1,"Sí, quería ser gracioso",3,0,3
+"dyG9Kz","Masculino",24,5,"Tres","Izq",5,"No, no quería ser gracioso",3,0,3
+"0W0elP","Masculino",25,6,"Serio","Der",8,"No, no quería ser gracioso",9,7,0
+"jV4Pp6","Masculino",26,4,"Serio","Izq",5,"No, no quería ser gracioso",8,2,0
+"ONqGqk","Masculino",34,8,"Tres","Der",10,"No, no quería ser gracioso",10,10,3
+"26dPqj","Masculino",27,2,"Serio","Der",8,"No, no quería ser gracioso",7,7,0
+"eXOe6o","Masculino",26,2,"Tres","Der",5,"Sí, quería ser gracioso",8,5,3
+"xWbdMd","Otro",30,1,"Tres","Izq",10,"Sí, quería ser gracioso",10,8,3
+"v96N5D","Masculino",25,4,"Tres","Izq",5,"No, no quería ser gracioso",8,5,3
+"jV4Mg6","Femenino",24,4,"Tres","Der",5,"Sí, quería ser gracioso",5,3,3
+"Kj2obV","Masculino",27,6,"Tres","Izq",5,"No, no quería ser gracioso",0,0,3
+"eXO7OQ","Femenino",24,4,"Tres","Izq",4,"Sí, quería ser gracioso",4,4,3
+"ZBkvre","Masculino",19,3,"Serio","Izq",5,"No, no quería ser gracioso",8,7,0
+"dyG8gA","Masculino",32,7,"Serio","Izq",6,"Sí, quería ser gracioso",8,10,0
+"R9ejz4","Masculino",25,1,"Serio","Der",4,"No, no quería ser gracioso",2,0,0
+"goPzYd","Masculino",24,4,"Tres","Der",6,"No, no quería ser gracioso",5,4,3
+"XbAQQd","Masculino",26,2,"Tres","Izq",8,"Sí, quería ser gracioso",8,3,3
+"v96WP8","Masculino",27,3,"Serio","Izq",5,"No, no quería ser gracioso",7,3,0
+"rZ9WyL","Masculino",21,5,"Cinco","Izq",7,"Sí, quería ser gracioso",10,5,5
+"bJRyDe","Femenino",33,8,"Tres","Der",4,"No, no quería ser gracioso",9,4,3
+"L24gP2","Femenino",41,4,"Tres","Izq",3,"Sí, quería ser gracioso",3,0,3
+"lE854B","Masculino",27,3,"Tres","Izq",6,"Sí, quería ser gracioso",10,3,3
+"GPOyeZ","Femenino",27,8,"Tres","Izq",6,"Sí, quería ser gracioso",6,3,3
+"ZBbLlo","Masculino",43,9,"Tres","Izq",0,"Sí, quería ser gracioso",6,4,3
+"BRJVV1","Masculino",23,3,"Serio","Izq",8,"No, no quería ser gracioso",8,9,0
+"9KAPOE","Femenino",26,4,"Cinco","Izq",4,"No, no quería ser gracioso",6,4,5
+"EOo2AA","Masculino",34,7,"Tres","Der",5,"Sí, quería ser gracioso",10,5,3
+"26G8bD","Masculino",24,3,"Tres","Izq",4,"No, no quería ser gracioso",5,5,3
+"J4vqNo","Masculino",32,1,"Tres","Der",5,"Sí, quería ser gracioso",6,5,3
+"ZBrakv","Masculino",25,6,"Cinco","Der",3,"Sí, quería ser gracioso",5,4,5
+"7krdW0","Femenino",43,6,"Serio","Der",5,"No, no quería ser gracioso",7,0,0
+"rZMK2N","Masculino",32,7,"Tres","Izq",5,"Sí, quería ser gracioso",2,4,3
+"ONMYbK","Femenino",30,3,"Serio","Izq",5,"No, no quería ser gracioso",5,6,0
+"rZMdPp","Masculino",22,6,"Tres","Izq",5,"No, no quería ser gracioso",6,3,3
+"ojL7M5","Masculino",24,6,"Tres","Der",6,"Sí, quería ser gracioso",10,7,3
+"NZZ0vp","Masculino",34,4,"Tres","Der",1,"Sí, quería ser gracioso",7,1,3
+"XbbEKL","Femenino",30,6,"Tres","Der",6,"No, no quería ser gracioso",10,6,3
+"p22PXP","Femenino",19,3,"Tres","Izq",7,"Sí, quería ser gracioso",8,9,3
+"xWWNEk","Femenino",26,1,"Tres","Izq",5,"Sí, quería ser gracioso",6,7,3
+"bJJvgL","Femenino",20,7,"Cinco","Izq",4,"Sí, quería ser gracioso",6,2,5
+"dyyzYA","Masculino",26,8,"Serio","Der",5,"No, no quería ser gracioso",8,7,0
+"ZBBe70","Masculino",29,5,"Cinco","Izq",5,"Sí, quería ser gracioso",5,3,5
+"dyyRKz","Masculino",25,4,"Serio","Izq",6,"No, no quería ser gracioso",6,5,0
+"1aaBNO","Masculino",26,5,"Tres","Izq",5,"No, no quería ser gracioso",10,7,3
+"7kkzvA","Masculino",26,3,"Tres","Izq",6,"Sí, quería ser gracioso",9,7,3
+"GPPEaL","Masculino",25,1,"Tres","Izq",0,"Sí, quería ser gracioso",5,2,3
+"ojjLgV","Masculino",27,7,"Tres","Der",2,"Sí, quería ser gracioso",10,0,3
+"Pqq78b","Femenino",31,5,"Serio","Der",2,"No, no quería ser gracioso",2,0,0
+"EOOpJl","Masculino",28,4,"Tres","Izq",3,"Sí, quería ser gracioso",6,0,3
+"jVVO0x","Femenino",25,3,"Serio","Izq",8,"No, no quería ser gracioso",8,7,0
+"xWqxq9","Femenino",27,4,"Tres","Izq",7,"Sí, quería ser gracioso",6,6,3
+"BRydzR","Masculino",25,5,"Serio","Izq",6,"No, no quería ser gracioso",10,3,0
+"V6eQOJ","Masculino",26,5,"Cinco","Der",4,"Sí, quería ser gracioso",6,4,5
+"kPo6ao","Masculino",27,4,"Tres","Der",4,"No, no quería ser gracioso",6,2,3
+"ojPMJX","Femenino",38,5,"Serio","Izq",6,"No, no quería ser gracioso",8,7,0
+"jVRMN1","Masculino",27,3,"Tres","Izq",6,"Sí, quería ser gracioso",6,5,3
+"rZ4V8R","Femenino",26,3,"Cinco","Der",4,"Sí, quería ser gracioso",5,2,5
+"5A7EJE","Otro",22,4,"Tres","Der",6,"No, no quería ser gracioso",4,6,3
+"NZjPz0","Masculino",28,3,"Serio","Izq",7,"No, no quería ser gracioso",10,8,0
+"5AJe4b","Masculino",42,6,"Tres","Izq",2,"Sí, quería ser gracioso",1,0,3
+"xWA6zJ","Masculino",25,3,"Tres","Der",0,"Sí, quería ser gracioso",2,0,3
+"bJoAR6","Masculino",28,5,"Tres","Izq",5,"Sí, quería ser gracioso",3,4,3
+"Kj9gBz","Masculino",47,4,"Cinco","Der",4,"Sí, quería ser gracioso",7,4,5
+"R9AgEv","Femenino",30,3,"Serio","Der",6,"No, no quería ser gracioso",7,4,0
+"26pq0M","Femenino",25,2,"Tres","Izq",4,"Sí, quería ser gracioso",9,7,3
+"4bZJWB","Femenino",29,4,"Tres","Izq",3,"Sí, quería ser gracioso",4,3,3
+"V6r5ag","Femenino",35,3,"Cinco","Izq",6,"Sí, quería ser gracioso",8,7,5
+"EOpQ2N","Prefiero no decirlo",25,7,"Tres","Izq",6,"Sí, quería ser gracioso",6,8,3
+"dy72jy","Femenino",18,2,"Tres","Izq",7,"Sí, quería ser gracioso",7,6,3
+"GPM4P2","Femenino",24,9,"Cinco","Izq",10,"No, no quería ser gracioso",10,10,5
+"p2gqGE","Masculino",23,6,"Tres","Izq",6,"Sí, quería ser gracioso",5,7,3
+"ONRWyg","Masculino",21,3,"Cinco","Der",4,"Sí, quería ser gracioso",3,0,5
+"v9oP58","Masculino",23,7,"Tres","Der",6,"Sí, quería ser gracioso",7,7,3
+"ONOGdM","Femenino",25,4,"Tres","Izq",4,"No, no quería ser gracioso",3,3,3
+"6BaxgP","Masculino",26,4,"Cinco","Der",2,"Sí, quería ser gracioso",8,2,5
+"8l7G6x","Femenino",26,7,"Tres","Izq",3,"Sí, quería ser gracioso",1,4,3
+"yaVxGW","Masculino",27,2,"Cinco","Izq",5,"Sí, quería ser gracioso",8,6,5
+"PqVWjP","Masculino",26,6,"Cinco","Izq",6,"No, no quería ser gracioso",4,2,5
+"z6a7kR","Femenino",29,3,"Tres","Izq",8,"Sí, quería ser gracioso",7,7,3
+"26qLEp","Femenino",23,6,"Cinco","Der",5,"Sí, quería ser gracioso",4,4,5
+"QQgddX","Femenino",35,2,"Tres","Der",6,"Sí, quería ser gracioso",6,3,3
+"NZKYGp","Femenino",27,5,"Tres","Izq",2,"Sí, quería ser gracioso",5,0,3
+"1aZ68b","Masculino",26,1,"Tres","Izq",7,"No, no quería ser gracioso",8,6,3
+"xWk1Wy","Masculino",35,5,"Cinco","Izq",7,"Sí, quería ser gracioso",7,7,5
+"1aZobl","Masculino",22,4,"Cinco","Der",2,"Sí, quería ser gracioso",0,1,5
+"MxkWOA","Femenino",26,5,"Cinco","Der",4,"No, no quería ser gracioso",7,7,5
+"6lJjDJ","Femenino",25,5,"Tres","Der",8,"Sí, quería ser gracioso",8,7,3
+"eJZELo","Femenino",26,4,"Tres","Izq",6,"Sí, quería ser gracioso",8,5,3
+"jRDGja","Femenino",21,3,"Tres","Izq",4,"Sí, quería ser gracioso",4,4,3
+"dMWJRz","Masculino",24,5,"Tres","Izq",6,"No, no quería ser gracioso",8,8,3
+"yQPVv4","Masculino",35,6,"Cinco","Der",6,"Sí, quería ser gracioso",8,6,5
+"09QNDQ","Masculino",21,7,"Tres","Der",5,"Sí, quería ser gracioso",5,3,3
+"M41Lak","Femenino",34,10,"Tres","Izq",4,"Sí, quería ser gracioso",1,1,3
+"QZok2A","Masculino",21,9,"Serio","Izq",4,"No, no quería ser gracioso",5,2,0
+"2WjRzV","Masculino",28,1,"Cinco","Izq",7,"Sí, quería ser gracioso",7,6,5
+"RNW24d","Masculino",29,5,"Cinco","Der",7,"No, no quería ser gracioso",8,5,5
+"glbgPO","Masculino",29,4,"Tres","Izq",8,"No, no quería ser gracioso",8,7,3
+"NjqgBB","Femenino",28,5,"Tres","Der",8,"Sí, quería ser gracioso",7,6,3
+"pErN18","Masculino",26,2,"Cinco","Der",6,"Sí, quería ser gracioso",10,7,5
+"qraBW8","Femenino",28,3,"Serio","Izq",5,"No, no quería ser gracioso",5,5,0
+"r4Bkgp","Femenino",27,7,"Tres","Izq",7,"No, no quería ser gracioso",8,7,3
+"yQNgGd","Masculino",21,6,"Tres","Izq",4,"Sí, quería ser gracioso",7,0,3
+"Z7oW7o","Otro",21,3,"Serio","Izq",NA,NA,NA,NA,0
+"KEe4Ez","Masculino",22,4,"Serio","Izq",6,"No, no quería ser gracioso",8,7,0
+"qraQg9","Masculino",24,1,"Tres","Izq",4,"Sí, quería ser gracioso",8,3,3
+"jR670x","Femenino",23,8,"Cinco","Izq",7,"Sí, quería ser gracioso",8,5,5
+"xqM0KE","Masculino",26,5,"Cinco","Der",2,"No, no quería ser gracioso",5,0,5
+"O24VKA","Masculino",24,3,"Tres","Der",10,"Sí, quería ser gracioso",8,8,3
+"6lKzjN","Femenino",26,2,"Serio","Izq",3,"Sí, quería ser gracioso",5,3,0
+"O27z08","Masculino",28,4,"Cinco","Der",2,"Sí, quería ser gracioso",10,4,5
+"VezkJE","Masculino",23,3,"Tres","Der",2,"Sí, quería ser gracioso",1,0,3
+"r4Aj2p","Masculino",34,1,"Tres","Der",3,"Sí, quería ser gracioso",10,0,3
+"Y6W48J","Masculino",35,5,"Tres","Der",10,"No, no quería ser gracioso",10,8,3
+"O2585a","Masculino",25,5,"Tres","Der",5,"Sí, quería ser gracioso",7,5,3
+"aLYZky","Femenino",26,2,"Tres","Izq",8,"Sí, quería ser gracioso",10,7,3
+"46x9jo","Masculino",31,4,"Tres","Izq",2,"Sí, quería ser gracioso",4,5,3
+"Ve5rN6","Masculino",22,7,"Cinco","Der",2,"Sí, quería ser gracioso",3,0,5
+"NjAoXQ","Masculino",26,5,"Tres","Izq",3,"Sí, quería ser gracioso",5,4,3
+"RNzYGl","Femenino",24,3,"Cinco","Izq",3,"Sí, quería ser gracioso",4,3,5
+"PxAMab","Masculino",27,8,"Cinco","Der",1,"Sí, quería ser gracioso",3,2,5
+"9k1pxK","Masculino",38,8,"Cinco","Izq",3,"No, no quería ser gracioso",2,0,5
+"RN4jKv","Femenino",22,4,"Serio","Izq",6,"No, no quería ser gracioso",6,3,0
+"46kdrY","Masculino",31,2,"Tres","Der",6,"Sí, quería ser gracioso",10,5,3
+"GG1WgL","Masculino",30,5,"Cinco","Izq",3,"Sí, quería ser gracioso",8,5,5
+"ER19YB","Masculino",23,5,"Serio","Izq",6,"No, no quería ser gracioso",8,5,0
+"JPLq74","Femenino",28,4,"Cinco","Der",5,"Sí, quería ser gracioso",7,6,5
+"NjL8AB","Masculino",23,3,"Tres","Der",4,"Sí, quería ser gracioso",6,2,3
+"QZdWVl","Masculino",23,3,"Cinco","Der",1,"Sí, quería ser gracioso",0,0,5
+"8B8KvP","Femenino",25,7,"Cinco","Der",7,"Sí, quería ser gracioso",10,7,5
+"O2YbpK","Femenino",34,3,"Tres","Der",5,"No, no quería ser gracioso",5,2,3
+"2WvYLg","Masculino",19,8,"Cinco","Der",3,"Sí, quería ser gracioso",6,4,5
+"GGDA9z","Masculino",24,3,"Cinco","Der",7,"No, no quería ser gracioso",7,7,5
+"46NEyo","Masculino",25,4,"Cinco","Der",6,"Sí, quería ser gracioso",10,3,5
+"oPVa7P","Femenino",51,10,"Tres","Izq",4,"Sí, quería ser gracioso",4,1,3
+"jRGVaQ","Masculino",26,2,"Cinco","Izq",1,"Sí, quería ser gracioso",5,0,5
+"GGX69j","Masculino",22,7,"Cinco","Izq",5,"Sí, quería ser gracioso",7,4,5
+"6lpROk","Femenino",27,7,"Tres","Der",5,"Sí, quería ser gracioso",7,5,3
+"ER65rB","Masculino",31,2,"Tres","Der",5,"No, no quería ser gracioso",8,0,3
+"vZzeAl","Masculino",26,6,"Cinco","Der",2,"No, no quería ser gracioso",5,2,5
+"z9ODMR","Masculino",21,1,"Serio","Izq",7,"No, no quería ser gracioso",10,8,0
+"qrpjy9","Masculino",25,4,"Tres","Izq",6,"No, no quería ser gracioso",8,7,3
+"xqEDgG","Femenino",27,5,"Tres","Der",5,"Sí, quería ser gracioso",6,5,3
+"LrBGb1","Masculino",36,7,"Cinco","Izq",6,"Sí, quería ser gracioso",4,2,5
+"ERe6rX","Femenino",21,3,"Tres","Der",3,"Sí, quería ser gracioso",6,0,3
+"koXQAe","Masculino",25,4,"Cinco","Der",4,"Sí, quería ser gracioso",7,6,5
+"O2KM4A","Femenino",27,7,"Tres","Der",3,"Sí, quería ser gracioso",2,0,3
+"vZVZZA","Masculino",28,4,"Tres","Izq",5,"No, no quería ser gracioso",5,5,3
+"RNq9Kp","Masculino",30,2,"Cinco","Der",3,"Sí, quería ser gracioso",6,3,5
+"bpQ9x1","Otro",27,3,"Cinco","Der",7,"No, no quería ser gracioso",9,5,5
+"oPLDVV","Femenino",25,2,"Cinco","Izq",8,"Sí, quería ser gracioso",7,5,5
+"P7dVYx","Masculino",29,5,"Cinco","Izq",7,"Sí, quería ser gracioso",5,5,5
+"K9plJg","Masculino",40,3,"Tres","Izq",7,"Sí, quería ser gracioso",10,7,3
+"Na6vRG","Masculino",29,5,"Cinco","Der",6,"Sí, quería ser gracioso",5,2,5
+"aRG5gv","Femenino",27,4,"Cinco","Der",5,"No, no quería ser gracioso",7,6,5
+"eV91QQ","Masculino",43,6,"Tres","Der",6,"Sí, quería ser gracioso",10,2,3
+"VKbp9y","Masculino",22,3,"Serio","Izq",5,"No, no quería ser gracioso",6,4,0
+"xAA5ov","Masculino",21,5,"Cinco","Izq",0,"Sí, quería ser gracioso",0,0,5
+"DjLZOX","Femenino",26,2,"Tres","Izq",5,"No, no quería ser gracioso",7,3,3
+"1jA25W","Masculino",23,6,"Tres","Der",8,"Sí, quería ser gracioso",9,6,3
+"lpb9WV","Masculino",23,6,"Tres","Der",7,"No, no quería ser gracioso",10,4,3
+"ORD6zA","Masculino",18,8,"Tres","Izq",4,"Sí, quería ser gracioso",9,5,3
+"1jkbab","Masculino",29,4,"Tres","Izq",7,"No, no quería ser gracioso",8,7,3
+"W48G2R","Femenino",26,3,"Tres","Izq",3,"Sí, quería ser gracioso",8,2,3
+"rXPo6N","Masculino",29,1,"Tres","Izq",8,"Sí, quería ser gracioso",9,0,3
+"DLdXx5","Masculino",27,4,"Tres","Izq",8,"Sí, quería ser gracioso",8,7,3
+"XjGzjj","Masculino",27,7,"Cinco","Izq",6,"Sí, quería ser gracioso",4,1,5
+"4Zvldb","Masculino",34,6,"Cinco","Der",1,"Sí, quería ser gracioso",7,1,5
+"d7Z6DK","Masculino",21,4,"Tres","Izq",0,"Sí, quería ser gracioso",4,0,3
+"baNNj6","Masculino",25,3,"Tres","Izq",3,"No, no quería ser gracioso",4,0,3
+"1jpBk4","Femenino",23,2,"Cinco","Izq",6,"Sí, quería ser gracioso",10,10,5
+"ROkpoP","Masculino",23,1,"Tres","Der",7,"Sí, quería ser gracioso",8,2,3
+"QG42Wk","Prefiero no decirlo",23,4,"Cinco","Izq",5,"Sí, quería ser gracioso",6,4,5
+"oJzQqe","Femenino",30,3,"Tres","Der",4,"Sí, quería ser gracioso",5,2,3
+"yOkrG8","Masculino",25,5,"Cinco","Der",3,"Sí, quería ser gracioso",6,3,5
+"XjdoBz","Masculino",37,4,"Tres","Izq",5,"Sí, quería ser gracioso",4,3,3
+"AkX6el","Masculino",28,7,"Tres","Der",6,"No, no quería ser gracioso",7,5,3
+"7Qkpe9","Masculino",30,5,"Serio","Izq",8,"No, no quería ser gracioso",9,10,0
+"baJJ61","Masculino",19,3,"Tres","Izq",4,"Sí, quería ser gracioso",10,2,3
+"kLLGpd","Femenino",32,3,"Tres","Der",5,"Sí, quería ser gracioso",3,0,3
+"W44g1P","Masculino",32,3,"Tres","Der",5,"Sí, quería ser gracioso",7,5,3
+"rX7r0N","Femenino",26,4,"Tres","Izq",0,"Sí, quería ser gracioso",0,0,3
+"L8l5Oy","Femenino",33,6,"Tres","Der",3,"Sí, quería ser gracioso",7,4,3
+"RO7M0P","Masculino",39,5,"Tres","Der",4,"Sí, quería ser gracioso",6,2,3
+"VrRvlE","Masculino",26,5,"Cinco","Izq",4,"No, no quería ser gracioso",5,6,5
+"vkGjp4","Masculino",22,5,"Tres","Der",7,"Sí, quería ser gracioso",7,6,3
+"Y85NDN","Masculino",32,6,"Tres","Der",5,"No, no quería ser gracioso",5,8,3
+"BNKpDQ","Masculino",26,3,"Cinco","Der",3,"Sí, quería ser gracioso",3,1,5
+"LlzEAG","Femenino",31,10,"Cinco","Izq",0,"No, no quería ser gracioso",0,0,5
+"18Vgl1","Masculino",24,7,"Cinco","Der",5,"No, no quería ser gracioso",5,4,5
+"E9WrRr","Masculino",26,4,"Cinco","Izq",8,"No, no quería ser gracioso",10,9,5
+"paOEx1","Masculino",20,7,"Tres","Izq",8,"Sí, quería ser gracioso",9,9,3
+"45k6KA","Otro",24,3,"Tres","Izq",6,"Sí, quería ser gracioso",2,4,3
+"6oRxKO","Femenino",25,2,"Cinco","Izq",6,"Sí, quería ser gracioso",8,5,5
+"q6KYx8","Masculino",23,5,"Tres","Izq",5,"No, no quería ser gracioso",8,4,3
+"DQJ0NR","Femenino",35,2,"Tres","Der",4,"Sí, quería ser gracioso",5,2,3
+"lQ0rYv","Masculino",36,3,"Cinco","Der",6,"Sí, quería ser gracioso",9,7,5
+"5RpLQb","Masculino",39,3,"Cinco","Izq",5,"Sí, quería ser gracioso",9,5,5
+"OvVaGa","Masculino",34,4,"Tres","Der",5,"No, no quería ser gracioso",5,3,3
+"6oV40B","Masculino",24,3,"Tres","Izq",3,"No, no quería ser gracioso",4,5,3
+"VgW7Yj","Femenino",30,3,"Tres","Izq",3,"Sí, quería ser gracioso",7,0,3
+"r7eJMv","Femenino",23,3,"Tres","Der",6,"Sí, quería ser gracioso",4,4,3
+"pagPZb","Femenino",26,4,"Tres","Izq",5,"Sí, quería ser gracioso",3,4,3
+"Z0pRP0","Masculino",27,5,"Tres","Der",7,"No, no quería ser gracioso",7,6,3
+"p8bBz1","Masculino",21,5,"Tres","Der",6,"No, no quería ser gracioso",6,7,3
+"OO46rk","Otro",30,2,"Tres","Izq",7,"Sí, quería ser gracioso",7,5,3
+"oXBM41","Femenino",24,4,"Serio","Izq",7,"No, no quería ser gracioso",7,7,0
+"0NvOL9","Masculino",23,2,"Cinco","Der",3,"Sí, quería ser gracioso",0,0,5
+"ZqPoyo","Masculino",25,4,"Tres","Izq",6,"Sí, quería ser gracioso",6,5,3
+"gKOxAP","Masculino",23,9,"Cinco","Izq",7,"Sí, quería ser gracioso",7,5,5
+"gKg7lM","Masculino",27,7,"Tres","Izq",4,"Sí, quería ser gracioso",3,3,3
+"0NG5OQ","Femenino",22,7,"Serio","Izq",7,"No, no quería ser gracioso",8,5,0
+"EyOzyr","Masculino",24,3,"Tres","Der",6,"Sí, quería ser gracioso",7,3,3
+"4eeL25","Masculino",26,5,"Tres","Der",6,"No, no quería ser gracioso",8,5,3
+"gR49xl","Masculino",24,3,"Cinco","Izq",5,"Sí, quería ser gracioso",7,6,5
+"YLzZz6","Masculino",28,7,"Cinco","Der",7,"Sí, quería ser gracioso",9,2,5
+"Dla7Jj","Femenino",25,2,"Tres","Izq",5,"Sí, quería ser gracioso",3,3,3
+"0p5ZKA","Femenino",27,3,"Serio","Der",10,"No, no quería ser gracioso",10,6,0
+"5yo1VM","Masculino",25,4,"Cinco","Izq",5,"Sí, quería ser gracioso",4,3,5
+"Zp4l9v","Masculino",25,10,"Tres","Izq",5,"Sí, quería ser gracioso",4,0,3
+"YEY0yN","Masculino",26,5,"Serio","Izq",5,"No, no quería ser gracioso",4,3,0
+"LABdYl","Masculino",32,4,"Tres","Der",6,"Sí, quería ser gracioso",10,7,3
+"2qYjpp","Masculino",26,3,"Tres","Der",4,"No, no quería ser gracioso",9,2,3
+"6bB6DJ","Masculino",30,4,"Tres","Izq",5,"Sí, quería ser gracioso",7,5,3
+"XVba94","Masculino",29,5,"Tres","Izq",6,"Sí, quería ser gracioso",10,7,3
+"e14gNE","Masculino",25,6,"Tres","Izq",3,"No, no quería ser gracioso",2,2,3
+"dLBZGA","Masculino",25,4,"Tres","Izq",4,"No, no quería ser gracioso",6,0,3
+"VR2obl","Masculino",25,8,"Cinco","Der",7,"No, no quería ser gracioso",2,2,5
+"xXxXNyE","Femenino",56,10,"Tres","Der",9,"No, no quería ser gracioso",10,10,3
+"xXxVLzo","Femenino",37,2,"Cinco","Izq",8,"No, no quería ser gracioso",10,6,5
+"b5Vd4AL","Femenino",24,5,"Tres","Izq",3,"Sí, quería ser gracioso",5,1,3
+"MeKR7Ml","Femenino",26,6,"Cinco","Izq",5,"Sí, quería ser gracioso",0,3,5
+"pbxBJo1","Masculino",24,6,"Tres","Der",2,"No, no quería ser gracioso",0,0,3
+"dWqjk6z","Femenino",35,5,"Serio","Izq",5,"Sí, quería ser gracioso",5,0,0
+"PdjXpG1","Masculino",30,10,"Tres","Der",10,"Sí, quería ser gracioso",8,8,3
+"QK2BgZp","Femenino",26,7,"Serio","Izq",3,"No, no quería ser gracioso",9,3,0
+"D42bJRp","Masculino",28,3,"Tres","Der",7,"Sí, quería ser gracioso",10,8,3
+"kdaBbEo","Masculino",30,1,"Cinco","Izq",3,"Sí, quería ser gracioso",4,1,5
+"RGKyB7v","Femenino",23,7,"Tres","Izq",4,"Sí, quería ser gracioso",7,3,3
